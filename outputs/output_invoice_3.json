@@ -1,0 +1,34 @@
+{
+    "invoice_number": "123456",
+    "invoice_date": "10/11/2027",
+    "due_date": "24/11/2027",
+    "billed_by": "Your Company Name",
+    "billed_to": "Sara Blakely",
+    "line_items": [
+        {
+            "description": "Item 1",
+            "quantity": 1,
+            "unit_price": 25.0,
+            "total": 25.0
+        },
+        {
+            "description": "Item 2",
+            "quantity": 1,
+            "unit_price": 30.0,
+            "total": 30.0
+        },
+        {
+            "description": "Item 3",
+            "quantity": 1,
+            "unit_price": 25.0,
+            "total": 25.0
+        }
+    ],
+    "subtotal": 80.0,
+    "discount": 0.0,
+    "tax_or_gst": 0.0,
+    "total_amount": 80.0,
+    "currency": "$",
+    "payment_method": "bank transfer",
+    "notes": "Please pay within 30 days. Please ensure it is made within the due date."
+}

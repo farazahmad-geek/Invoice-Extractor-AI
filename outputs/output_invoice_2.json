@@ -1,0 +1,40 @@
+{
+    "invoice_number": "01234",
+    "invoice_date": null,
+    "due_date": null,
+    "billed_by": null,
+    "billed_to": "<COMPANY NAME>",
+    "line_items": [
+        {
+            "description": "Item 1",
+            "quantity": 1,
+            "unit_price": "00.00",
+            "total": "00.00"
+        },
+        {
+            "description": "Item 2",
+            "quantity": 1,
+            "unit_price": "00.00",
+            "total": "00.00"
+        },
+        {
+            "description": "Item 3",
+            "quantity": 1,
+            "unit_price": "00.00",
+            "total": "00.00"
+        },
+        {
+            "description": "Item 4",
+            "quantity": 1,
+            "unit_price": "00.00",
+            "total": "00.00"
+        }
+    ],
+    "subtotal": "00.00",
+    "discount": "00.00",
+    "tax_or_gst": "00.00",
+    "total_amount": "00.00",
+    "currency": "$",
+    "payment_method": null,
+    "notes": null
+}

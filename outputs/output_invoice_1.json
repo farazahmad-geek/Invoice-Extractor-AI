@@ -1,0 +1,40 @@
+{
+    "invoice_number": "1234",
+    "invoice_date": "1/01/2036",
+    "due_date": null,
+    "billed_by": "Invoice Fly",
+    "billed_to": "SAM ALTMAN",
+    "line_items": [
+        {
+            "description": "Item 1",
+            "quantity": 2,
+            "unit_price": 100.0,
+            "total": 200.0
+        },
+        {
+            "description": "Item 2",
+            "quantity": 1,
+            "unit_price": 150.0,
+            "total": 150.0
+        },
+        {
+            "description": "Item 3",
+            "quantity": 2,
+            "unit_price": 300.0,
+            "total": 600.0
+        },
+        {
+            "description": "Item 4",
+            "quantity": 1,
+            "unit_price": 300.0,
+            "total": 300.0
+        }
+    ],
+    "subtotal": 1250.0,
+    "discount": 0.0,
+    "tax_or_gst": 262.0,
+    "total_amount": 1512.0,
+    "currency": "$",
+    "payment_method": "Billionaire Bank of America",
+    "notes": "Please pay within 30 days. Client is responsible for all collection costs in the event of non-payment."
+}
